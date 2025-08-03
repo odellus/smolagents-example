@@ -1,0 +1,16 @@
+[project]
+name = "smolagents-example"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "arize-phoenix-otel>=0.12.1",
+    "fastmcp>=2.10.5",
+    "ipython>=9.4.0",
+    "mcpo>=0.0.16",
+    "openinference-instrumentation-litellm>=0.1.24",
+    "openinference-instrumentation-smolagents>=0.1.14",
+    "python-dotenv>=1.1.1",
+    "smolagents[litellm,mcp,toolkit]>=1.20.0",
+]
